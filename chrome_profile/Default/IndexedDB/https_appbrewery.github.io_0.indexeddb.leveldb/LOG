@@ -1,0 +1,5 @@
+2026/05/09-12:49:29.222 200c Creating DB C:\workspace\cursos\programacao\python\Projetos\ExerciseRoutineAutomate\chrome_profile\Default\IndexedDB\https_appbrewery.github.io_0.indexeddb.leveldb since it was missing.
+2026/05/09-12:49:29.406 200c Reusing MANIFEST C:\workspace\cursos\programacao\python\Projetos\ExerciseRoutineAutomate\chrome_profile\Default\IndexedDB\https_appbrewery.github.io_0.indexeddb.leveldb/MANIFEST-000001
+2026/05/09-12:49:30.475 2328 Level-0 table #5: started
+2026/05/09-12:49:30.606 2328 Level-0 table #5: 851899 bytes OK
+2026/05/09-12:49:30.635 2328 Delete type=0 #3
